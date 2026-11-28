@@ -53,7 +53,7 @@ FastAPI
 
 ## Why federation is a separate repository
 
-Federation is a valid Challenge direction, but a full multi-site federation adds site registration, governance, network trust, health monitoring, local training, aggregation, and privacy controls. Those features are maintained in a separate research repository so this Milestone 1 application can remain focused on a clean proof of feasibility. See `docs/MILESTONE2_3_ROADMAP.md`.
+Full multi-site federation adds site registration, governance, network trust, health monitoring, local training, aggregation, and privacy controls. Those features are maintained in a separate research repository so this Milestone 1 application can remain focused on a clean proof of feasibility. See `docs/MILESTONE2_3_ROADMAP.md`.
 
 ## Quick start
 
@@ -72,7 +72,7 @@ Open:
 - API docs: http://localhost:8000/docs
 - MinIO console: http://localhost:9001
 
-## Suggested Milestone 1 demo
+## Demo
 
 1. Add a synthetic cohort or a CCDI-style workbook.
 2. Inspect every workbook worksheet and its role.
@@ -115,7 +115,7 @@ Source columns can be dragged onto CCDI-oriented canonical targets, edited manua
 
 ## v1.4 edit workspace
 
-The Edit tab now uses an explicit table + searchable field browser instead of field drag-and-drop. This keeps editing safer and easier to understand: choose file → choose sheet/table → choose field → choose operation → review/confirm. Wide Excel/CSV/TSV sources now discover up to 250 columns for field selection while previews stay compact. Dragging remains available in Harmonize and Integrate where visual matching is useful.
+The Edit tab uses an explicit table + searchable field browser instead of field drag-and-drop. This keeps editing safer and easier to understand: choose file → choose sheet/table → choose field → choose operation → review/confirm. Wide Excel/CSV/TSV sources now discover up to 250 columns for field selection while previews stay compact. Dragging remains available in Harmonize and Integrate where visual matching is useful.
 
 ## Track 1 enhancement — CCDI candidate metadata and public source verification (Nov 2026)
 
